@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 144" width="60" height="144">
+  <!-- Guard Run Frame 2: Legs passing through (nearly vertical), arms neutral -->
+  <defs>
+    <linearGradient id="jacket" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#d43030"/>
+      <stop offset="50%" stop-color="#b82020"/>
+      <stop offset="100%" stop-color="#8a1515"/>
+    </linearGradient>
+    <linearGradient id="gpants" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1e1e32"/>
+      <stop offset="100%" stop-color="#101020"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Back leg (left, slight forward ~-10°) -->
+  <g transform="translate(28, 83)">
+    <rect x="-5" y="0" width="10" height="32" rx="4.5" fill="#101020" transform="rotate(-10)"/>
+    <g transform="translate(5.5, 31.5)">
+      <rect x="-4.5" y="0" width="9" height="29" rx="4" fill="#101020" transform="rotate(-3)"/>
+      <g transform="translate(0.5, 27)">
+        <rect x="-3" y="0" width="14" height="7" rx="2" fill="#111118"/>
+        <rect x="-3" y="5" width="14" height="2" rx="1" fill="#333"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- Back arm (left, near neutral) -->
+  <g transform="translate(22, 44)">
+    <rect x="-4.5" y="0" width="9" height="23" rx="4" fill="#8a1515" transform="rotate(-5)"/>
+    <g transform="translate(2, 22.5)">
+      <rect x="-4" y="0" width="8" height="20" rx="3.5" fill="#b58860" transform="rotate(-2)"/>
+      <circle cx="0" cy="19" r="4.5" fill="#d4a07a"/>
+    </g>
+  </g>
+
+  <!-- Torso (security jacket) -->
+  <path d="M17,83 L17,45 Q17,41 21,41 L39,41 Q43,41 43,45 L43,83 L39,85 L21,85 Z" fill="url(#jacket)"/>
+  <!-- Epaulettes (shoulder patches) -->
+  <rect x="17" y="42" width="8" height="5" rx="1.5" fill="#dd3535"/>
+  <rect x="35" y="42" width="8" height="5" rx="1.5" fill="#dd3535"/>
+  <!-- Badge -->
+  <g transform="translate(26, 55)">
+    <rect x="0" y="0" width="12" height="9" rx="2" fill="#dda020"/>
+    <rect x="1.5" y="1.5" width="9" height="6" rx="1" fill="#cc8a10"/>
+    <circle cx="6" cy="4.5" r="2" fill="#eebb30"/>
+  </g>
+  <!-- Button line -->
+  <line x1="30" y1="48" x2="30" y2="82" stroke="#6a1010" stroke-width="1.8"/>
+  <!-- Belt -->
+  <rect x="18" y="78" width="24" height="4" rx="1" fill="#222"/>
+  <rect x="27" y="77" width="6" height="6" rx="1" fill="#aa8820"/>
+  <!-- Collar -->
+  <path d="M23,43 Q27,47 30,43 Q33,47 37,43" fill="none" stroke="#6a1010" stroke-width="2"/>
+  <!-- Tie/cravat -->
+  <polygon points="28,44 30,54 32,44" fill="#1a1a2e"/>
+
+  <!-- Front leg (right, nearly vertical ~0°) -->
+  <g transform="translate(32, 83)">
+    <rect x="-5" y="0" width="10" height="32" rx="4.5" fill="url(#gpants)" transform="rotate(0)"/>
+    <g transform="translate(0, 32)">
+      <rect x="-4.5" y="0" width="9" height="29" rx="4" fill="#1e1e32" transform="rotate(0)"/>
+      <g transform="translate(0, 27)">
+        <rect x="-3" y="0" width="14" height="7" rx="2" fill="#111118"/>
+        <rect x="-3" y="5" width="14" height="2" rx="1" fill="#333"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- Front arm (right, near neutral) -->
+  <g transform="translate(38, 44)">
+    <rect x="-4.5" y="0" width="9" height="23" rx="4" fill="url(#jacket)" transform="rotate(5)"/>
+    <g transform="translate(-1.5, 22.8)">
+      <rect x="-4" y="0" width="8" height="20" rx="3.5" fill="#d4a07a" transform="rotate(2)"/>
+      <circle cx="0" cy="19" r="4.5" fill="#d4a07a"/>
+    </g>
+  </g>
+
+  <!-- Neck -->
+  <rect x="26" y="35" width="8" height="8" rx="3" fill="#d4a07a"/>
+
+  <!-- Head -->
+  <ellipse cx="30" cy="22" rx="13" ry="14.5" fill="#d4a07a"/>
+  <ellipse cx="33" cy="23" rx="8" ry="11.5" fill="#b58860" opacity="0.3"/>
+  <ellipse cx="43" cy="23" rx="3" ry="4.5" fill="#b58860"/>
+  <ellipse cx="43" cy="23" rx="1.8" ry="3" fill="#c89870"/>
+
+  <!-- Crew cut hair (short, dark) -->
+  <path d="M18,17 Q17,10 23,9 Q27,7 30,8 Q34,7 38,9 Q43,10 42,17 L41,15 Q39,11 34,10 Q28,10 23,12 Q20,14 19,17 Z" fill="#1a1a1a"/>
+
+  <!-- Security cap -->
+  <g>
+    <!-- Cap body -->
+    <path d="M16,17 L44,17 L43,10 Q37,5 30,5 Q23,5 17,10 Z" fill="#1e1e38"/>
+    <!-- Cap brim (forward-facing visor) -->
+    <path d="M36,17 L52,14 L51,17 L50,19 L36,19 Z" fill="#1e1e38"/>
+    <path d="M36,17 L52,14 L51,16 L36,18 Z" fill="rgba(0,0,0,0.25)"/>
+    <!-- Cap badge -->
+    <circle cx="30" cy="11" r="4" fill="#dda020"/>
+    <circle cx="30" cy="11" r="2.5" fill="#eebb30"/>
+    <!-- Cap band -->
+    <rect x="17" y="15" width="26" height="3" rx="1" fill="#dda020"/>
+  </g>
+
+  <!-- Eyes (stern, angry) -->
+  <ellipse cx="36" cy="22" rx="3.5" ry="2.5" fill="white"/>
+  <ellipse cx="27" cy="22.5" rx="3" ry="2.2" fill="white"/>
+  <circle cx="37" cy="22.2" r="2" fill="#1a0a0a"/>
+  <circle cx="27.8" cy="22.7" r="1.7" fill="#1a0a0a"/>
+  <circle cx="37.5" cy="21.7" r="0.6" fill="white"/>
+
+  <!-- Angry eyebrows (V-shaped, furrowed) -->
+  <path d="M33,18 L40,20" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M23,20.5 L29,18" stroke="#1a1a1a" stroke-width="2.2" stroke-linecap="round"/>
+
+  <!-- Nose (broader) -->
+  <path d="M33,24 Q35,27.5 33,29" fill="none" stroke="#a07050" stroke-width="1.2" stroke-linecap="round"/>
+
+  <!-- Mouth (angry grimace) -->
+  <path d="M29,32 Q33,30 37,32" fill="none" stroke="#8a5040" stroke-width="1.5" stroke-linecap="round"/>
+
+  <!-- Stubble/shadow on jaw -->
+  <ellipse cx="30" cy="32" rx="9" ry="4" fill="#b08060" opacity="0.15"/>
+</svg>

@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 144" width="60" height="144">
+  <!-- Player Jump: Legs tucked, arms up, dynamic airborne pose -->
+  <defs>
+    <linearGradient id="hoodie" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#55aaff"/>
+      <stop offset="50%" stop-color="#3377ee"/>
+      <stop offset="100%" stop-color="#2255bb"/>
+    </linearGradient>
+    <linearGradient id="pants" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2e2e42"/>
+      <stop offset="100%" stop-color="#1a1a2e"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Back leg (left) — tucked up and slightly back -->
+  <g transform="translate(27, 83)">
+    <rect x="-4.5" y="0" width="9" height="30" rx="4" fill="#1a1a2e" transform="rotate(25)"/>
+    <g transform="translate(-10, 26)">
+      <rect x="-4" y="0" width="8" height="26" rx="3.5" fill="#1a1a2e" transform="rotate(-40)"/>
+      <g transform="translate(17, 20)">
+        <rect x="-3" y="0" width="14" height="7" rx="2" fill="#dddddd"/>
+        <rect x="-3" y="5" width="14" height="2" rx="1" fill="#888888"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- Back arm (left, reaching up/forward) -->
+  <g transform="translate(22, 44)">
+    <rect x="-4" y="0" width="8" height="22" rx="3.5" fill="#2255bb" transform="rotate(-40)"/>
+    <g transform="translate(14, 17)">
+      <rect x="-3.5" y="0" width="7" height="18" rx="3" fill="#d4a878" transform="rotate(-20)"/>
+      <circle cx="5" cy="16" r="3.5" fill="#f0c8a0"/>
+    </g>
+  </g>
+
+  <!-- Torso (slight forward lean) -->
+  <g transform="rotate(-5, 30, 63)">
+    <path d="M18,83 L18,46 Q18,42 22,42 L38,42 Q42,42 42,46 L42,83 L38,85 L22,85 Z" fill="url(#hoodie)"/>
+    <rect x="22" y="65" width="16" height="8" rx="2" fill="#2a66cc" opacity="0.5"/>
+    <line x1="30" y1="48" x2="30" y2="82" stroke="#1a4499" stroke-width="1.5"/>
+    <path d="M24,44 Q27,48 30,44 Q33,48 36,44" fill="none" stroke="#1a4499" stroke-width="1.5"/>
+    <ellipse cx="30" cy="40" rx="10" ry="5" fill="#2a66cc"/>
+  </g>
+
+  <!-- Front leg (right) — tucked forward and up -->
+  <g transform="translate(33, 83)">
+    <rect x="-4.5" y="0" width="9" height="30" rx="4" fill="url(#pants)" transform="rotate(-35)"/>
+    <g transform="translate(17, 24.5)">
+      <rect x="-4" y="0" width="8" height="26" rx="3.5" fill="#2a2a3e" transform="rotate(-50)"/>
+      <g transform="translate(20, 16.7)">
+        <rect x="-3" y="0" width="14" height="7" rx="2" fill="#eeeeee"/>
+        <rect x="-3" y="5" width="14" height="2" rx="1" fill="#999999"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- Front arm (right, reaching up) -->
+  <g transform="translate(38, 44)">
+    <rect x="-4" y="0" width="8" height="22" rx="3.5" fill="url(#hoodie)" transform="rotate(-50)"/>
+    <g transform="translate(16.8, 14.2)">
+      <rect x="-3.5" y="0" width="7" height="18" rx="3" fill="#f0c8a0" transform="rotate(-15)"/>
+      <circle cx="4" cy="16" r="3.5" fill="#f0c8a0"/>
+    </g>
+  </g>
+
+  <!-- Neck -->
+  <rect x="27" y="34" width="6" height="8" rx="2" fill="#f0c8a0"/>
+
+  <!-- Head (slight look up) -->
+  <ellipse cx="30" cy="22" rx="12" ry="14" fill="#f0c8a0"/>
+  <ellipse cx="33" cy="23" rx="7" ry="11" fill="#d4a878" opacity="0.35"/>
+  <ellipse cx="42" cy="23" rx="3" ry="4.5" fill="#d4a878"/>
+  <ellipse cx="42" cy="23" rx="1.8" ry="3" fill="#e8b888"/>
+
+  <!-- Hair (wind-blown) -->
+  <path d="M17,18 Q14,10 20,8 Q24,2 30,6 Q35,1 40,8 Q45,5 44,13 Q46,17 43,20 L41,18 Q39,11 34,10 Q29,8 24,11 Q20,14 18,18 Z" fill="#3a2218"/>
+  <!-- Wind-blown hair strands -->
+  <path d="M18,16 Q14,14 12,17" fill="none" stroke="#3a2218" stroke-width="2" stroke-linecap="round"/>
+  <path d="M17,19 Q13,18 11,21" fill="none" stroke="#3a2218" stroke-width="1.5" stroke-linecap="round"/>
+
+  <!-- Eyes (looking slightly up, alert) -->
+  <ellipse cx="35" cy="20" rx="3.8" ry="3.2" fill="white"/>
+  <ellipse cx="27" cy="20.5" rx="3.2" ry="2.8" fill="white"/>
+  <circle cx="36" cy="19.5" r="2" fill="#2a1a0a"/>
+  <circle cx="27.8" cy="20" r="1.7" fill="#2a1a0a"/>
+  <circle cx="36.5" cy="19" r="0.7" fill="white"/>
+  <circle cx="28.3" cy="19.5" r="0.6" fill="white"/>
+  <path d="M32,17" stroke="#3a2218" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M31.5,16.5 L39,17" stroke="#3a2218" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M24,17.5 L29,16.5" stroke="#3a2218" stroke-width="1.6" stroke-linecap="round"/>
+
+  <!-- Mouth (open, exertion) -->
+  <ellipse cx="33" cy="29.5" rx="3" ry="2" fill="#8a4030"/>
+  <path d="M30.5,29.5 Q33,31.5 35.5,29.5" fill="none" stroke="#6a3020" stroke-width="0.8"/>
+</svg>

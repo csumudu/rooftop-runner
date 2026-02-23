@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rooftop Runner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="game-container">
+    <canvas id="game-canvas" width="1280" height="720"></canvas>
+    <div id="start-overlay">
+      <h1>ROOFTOP RUNNER</h1>
+      <div class="subtitle">Escape the guard across the rooftops</div>
+      <input id="name-input" type="text" maxlength="16" placeholder="Enter your name..." autocomplete="off" spellcheck="false">
+      <p class="hint">Press <strong>ENTER</strong> to start</p>
+      <div class="controls">
+        <div class="control-row"><span class="key">W</span> Jump</div>
+        <div class="control-row"><span class="key">S</span> Slide</div>
+        <div class="control-row"><span class="key">A</span> Speedwalk (slow down)</div>
+        <div class="control-row"><span class="key">D</span> Sprint (risky!)</div>
+      </div>
+      <div id="last-score" class="last-score" style="display:none"></div>
+    </div>
+    <div id="gameover-overlay" style="display:none">
+      <h1>GAME OVER</h1>
+      <div id="gameover-reason" class="gameover-reason"></div>
+      <div id="gameover-score" class="gameover-score"></div>
+      <p class="hint">Press <strong>ENTER</strong> to restart</p>
+    </div>
+  </div>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
